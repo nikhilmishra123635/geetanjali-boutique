@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-ivory text-charcoal font-body;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #f9e6a2 0%, #d4af37 60%, #a67c00 100%);
+}
+
+.maroon-gradient {
+  background: linear-gradient(180deg, #4a0f1a 0%, #2f0911 100%);
+}
+
+.pattern-overlay {
+  background-image: radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.12), transparent 50%),
+    radial-gradient(circle at 80% 0%, rgba(255, 248, 231, 0.18), transparent 40%);
+}
